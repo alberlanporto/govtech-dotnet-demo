@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings
+
+# Environment / secrets — NEVER commit these
+.env
+.env.*
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
