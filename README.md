@@ -4,7 +4,7 @@
 
 ---
 
-> **Multi-LLM AI Agent for Public Sector Finance — .NET 10 · C# · SSE Streaming**
+> **Multi-LLM AI Agent for Public Sector Finance — .NET 8 · C# · SSE Streaming**
 
 A production-inspired demonstration of an AI agent built for Brazilian public-sector financial systems (PCASP / SICONFI / LRF compliance).  
 This repository showcases **architecture and engineering patterns** — all financial data shown is fictional mock data.
@@ -92,7 +92,7 @@ src/
 
 ## Getting started
 
-**Prerequisites:** .NET 10 SDK, an API key for at least one provider (or Ollama running locally).
+**Prerequisites:** .NET 8 SDK, an API key for at least one provider (or Ollama running locally).
 
 ```bash
 git clone https://github.com/alberlanporto/govtech-dotnet-demo
